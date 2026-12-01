@@ -1,5 +1,5 @@
 #!name=微信小程序去广告
-#!desc=收录微信小程序常用广告域名，当前包含点点畅行/畅充的弹窗、Banner、悬浮、插屏、激励视频和“外部合作”广告规则；扫码充电、订单、余额等功能不受影响。
+#!desc=收录微信小程序常用广告域名，当前包含点点畅行/畅充的弹窗、Banner、悬浮、插屏、激励视频、“外部合作”广告，以及 shanhu188/珊瑚广告聚合插件；扫码充电、订单、余额等功能不受影响。
 #!author=DSH
 #!tag=去广告
 #!loon_version=3.5.1(983)
@@ -14,8 +14,8 @@ DOMAIN,wxsnsdy.wxs.qq.com,REJECT
 DOMAIN,wxsmsdy.video.qq.com,REJECT
 DOMAIN,wxsnsdythumb.wxs.qq.com,REJECT
 
-# 可选：连“畅充碰一碰红包”的悬浮推广入口也去掉时，取消下一行注释
-# DOMAIN,page.m.shanhu188.com,REJECT
+# 微信小程序广告聚合插件（杭州步点 / 珊瑚，wechatAggregationPlugin、klmngAd 等）
+DOMAIN-SUFFIX,shanhu188.com,REJECT
 
 [Rewrite]
 # ===== 点点畅行 / 畅充 =====

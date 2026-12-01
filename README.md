@@ -22,3 +22,8 @@ loon://import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Ffengzheng3%2Floon
 ### 插件文件
 
 <https://raw.githubusercontent.com/fengzheng3/loon-rules/main/plugins/wechat-miniprogram-adblock.plugin>
+
+### 已知限制
+
+- 已屏蔽 `page.m.shanhu188.com` / `ads.shanhu188.com` 等 shanhu188 广告聚合插件请求（`wechatAggregationPlugin`、`klmngAd`、adplus 上报等）。
+- 首页自带的“广告退款”快捷入口以及点击后弹出的“请选择广告客服电话拨打”电话弹窗，是小程序自身页面里的静态 UI，不是网络广告；Loon 只能改网络请求，不能隐藏这类页面元素。若需要去掉它，需要修改小程序包或从页面入口避开。
