@@ -1,1 +1,21 @@
-# loon-rules
+# Loon Rules
+
+个人 Loon 规则与插件仓库，按类型分类维护。
+
+## 目录结构
+
+```text
+rules/
+  adblock.list   # 去广告规则
+  proxy.list     # 自定义代理规则
+  direct.list    # 自定义直连规则
+plugins/         # Loon 插件（.plugin / .lpx）
+```
+
+## 使用方式
+
+在 Loon 的「配置 → 规则 → 添加」中粘贴对应的 Raw 链接；插件在「配置 → 插件 → 添加插件」中粘贴 Raw 链接。
+
+- 去广告：<https://raw.githubusercontent.com/fengzheng3/loon-rules/main/rules/adblock.list>
+- 自定义代理：<https://raw.githubusercontent.com/fengzheng3/loon-rules/main/rules/proxy.list>
+- 自定义直连：<https://raw.githubusercontent.com/fengzheng3/loon-rules/main/rules/direct.list>
