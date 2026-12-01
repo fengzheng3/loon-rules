@@ -6,7 +6,8 @@
 
 | 文件 | 用途 | Raw 直链 |
 | --- | --- | --- |
-| `diandian-changxing-adblock.plugin` | 点点畅行 / 畅充 小程序去广告 | <https://raw.githubusercontent.com/fengzheng3/loon-rules/main/plugins/diandian-changxing-adblock.plugin> |
+| `wechat-miniprogram-adblock.plugin` | 微信小程序去广告（汇总版，当前包含点点畅行/畅充） | <https://raw.githubusercontent.com/fengzheng3/loon-rules/main/plugins/wechat-miniprogram-adblock.plugin> |
+| `diandian-changxing-adblock.plugin` | 点点畅行 / 畅充 小程序去广告（单应用版） | <https://raw.githubusercontent.com/fengzheng3/loon-rules/main/plugins/diandian-changxing-adblock.plugin> |
 
 ## 命名建议
 

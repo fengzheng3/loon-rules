@@ -1,0 +1,34 @@
+#!name=微信小程序去广告
+#!desc=收录微信小程序常用广告域名，当前包含点点畅行/畅充的弹窗、Banner、悬浮、插屏、激励视频和“外部合作”广告规则；扫码充电、订单、余额等功能不受影响。
+#!author=DSH
+#!tag=去广告
+#!loon_version=3.5.1(983)
+#!date=2026-12-01
+
+[Rule]
+# 点点畅行/畅充 接入的 AdPlus / JH 广告插件（banner、悬浮、插屏、激励视频等）
+DOMAIN-SUFFIX,yidianlingyi.cn,REJECT
+
+# 微信小程序官方广告素材 CDN（AdPlus 的兜底插屏广告会用到）
+DOMAIN,wxsnsdy.wxs.qq.com,REJECT
+DOMAIN,wxsmsdy.video.qq.com,REJECT
+DOMAIN,wxsnsdythumb.wxs.qq.com,REJECT
+
+# 可选：连“畅充碰一碰红包”的悬浮推广入口也去掉时，取消下一行注释
+# DOMAIN,page.m.shanhu188.com,REJECT
+
+[Rewrite]
+# ===== 点点畅行 / 畅充 =====
+# 1) 弹窗 / Banner / 悬浮图标 / 首页轮播广告
+#    小程序用 getReleaseNotice 的 showStyle=1/2/3 分别下发弹窗、悬浮、Banner 广告
+response if ${url} ~= /^https:\/\/api2\.hzchaoxiang\.cn\/api-business\/user\/applet\/getReleaseNotice/i then response.json.replace("data", null) | response.json.replace("success", true)
+
+# 2) 首页“外部合作 banner”
+#    小程序读取 data[0].children[0].children[0].isBlack，0 表示显示广告；这里改成 1
+response if ${url} ~= /^https:\/\/api2\.hzchaoxiang\.cn\/api-advert\/advert\/applet\/getAdvertTree/i then response.json.replace("data[0].children[0].children[0].isBlack", 1)
+
+# 3) 充电站详情页的商户广告位
+response if ${url} ~= /^https:\/\/api2\.hzchaoxiang\.cn\/api-advert\/tenant\/advert\/tenant\/process/i then response.json.replace("data", null)
+
+[MITM]
+hostname = %APPEND% api2.hzchaoxiang.cn

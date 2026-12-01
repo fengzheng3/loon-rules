@@ -1,0 +1,17 @@
+# Loon WeChat Mini Program Adblock Rules
+# 微信小程序去广告规则（域名级）
+#
+# 说明：本文件是 Loon「规则」列表，只包含域名/请求级规则。
+# 点点畅行/畅充的弹窗、Banner、悬浮广告需要响应改写，完整版请使用插件：
+# https://raw.githubusercontent.com/fengzheng3/loon-rules/main/plugins/wechat-miniprogram-adblock.plugin
+
+# 微信小程序官方广告素材 CDN
+DOMAIN,wxsnsdy.wxs.qq.com,REJECT
+DOMAIN,wxsmsdy.video.qq.com,REJECT
+DOMAIN,wxsnsdythumb.wxs.qq.com,REJECT
+
+# 点点畅行/畅充 接入的 AdPlus / JH 广告插件
+DOMAIN-SUFFIX,yidianlingyi.cn,REJECT
+
+# 可选：畅充“碰一碰红包”悬浮推广入口（默认注释，需要时取消下一行）
+# DOMAIN,page.m.shanhu188.com,REJECT
