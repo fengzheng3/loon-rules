@@ -19,3 +19,8 @@ plugins/         # Loon 插件（.plugin / .lpx）
 - 去广告：<https://raw.githubusercontent.com/fengzheng3/loon-rules/main/rules/adblock.list>
 - 自定义代理：<https://raw.githubusercontent.com/fengzheng3/loon-rules/main/rules/proxy.list>
 - 自定义直连：<https://raw.githubusercontent.com/fengzheng3/loon-rules/main/rules/direct.list>
+- 插件目录：[plugins/](https://github.com/fengzheng3/loon-rules/tree/main/plugins)
+
+## 插件
+
+- 点点畅行 / 畅充 小程序去广告：<https://raw.githubusercontent.com/fengzheng3/loon-rules/main/plugins/diandian-changxing-adblock.plugin>

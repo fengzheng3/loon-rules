@@ -1,11 +1,17 @@
 # Loon Plugins
 
-把需要托管的 Loon 插件文件（`.plugin` 或 `.lpx`）放在这个目录。
+这里存放可导入 Loon 的插件文件（`.plugin` 或 `.lpx`）。
 
-建议命名：
+## 已有插件
 
-- `adblock/<app-name>.plugin`
-- `rewrite/<app-name>.plugin`
-- `splash/<app-name>.plugin`
+| 文件 | 用途 | Raw 直链 |
+| --- | --- | --- |
+| `diandian-changxing-adblock.plugin` | 点点畅行 / 畅充 小程序去广告 | <https://raw.githubusercontent.com/fengzheng3/loon-rules/main/plugins/diandian-changxing-adblock.plugin> |
+
+## 命名建议
+
+- `adblock-<app-name>.plugin`：去广告
+- `rewrite-<app-name>.plugin`：重写
+- `splash-<app-name>.plugin`：去开屏
 
 每个插件文件内部的 `#!name`、`#!desc` 写清楚用途和适用 App。
